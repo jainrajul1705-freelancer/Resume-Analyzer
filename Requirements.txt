@@ -1,0 +1,12 @@
+# Core AI — Google Gemini (Free API)
+google-generativeai>=0.8.0
+ 
+# Gradio UI
+gradio>=4.44.0
+ 
+# Notebook support
+nbformat>=5.10.0
+ 
+# Utilities (standard library — no install needed)
+# json, re, os
+ 
